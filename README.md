@@ -15,7 +15,7 @@ Works on Linux and on Windows through **WSL2** (the window shows up through WSLg
 On Windows, open an **Ubuntu (WSL)** terminal first. Then:
 
 ```bash
-git clone https://github.com/<you>/lvgl-sim.git
+git clone https://github.com/michaelneudorfer/lvgl-sim.git
 cd lvgl-sim
 ./setup.sh
 ```
