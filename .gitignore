@@ -1,0 +1,3 @@
+lvgl_micropython/
+__pycache__/
+*.pyc
